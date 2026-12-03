@@ -1,8 +1,9 @@
 export const brand = {
-  name: "Ziza Moto",
+  name: "Revautomobile",
   tagline: "Driven by distinction.",
-  phone: "+234 800 000 0000",
-  whatsapp: "2348000000000",
-  address: "Victoria Island, Lagos, Nigeria",
+  phone: "+234 810 118 2959",
+  whatsapp: "2348101182959",
+  email: "revelationemalumhe@gmail.com",
+  address: "Nigeria",
   logo: "/brand-mark.svg",
 };

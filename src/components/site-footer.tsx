@@ -1,4 +1,4 @@
-import { ArrowUpRight, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import { brand } from "@/config/brand";
 
 export function SiteFooter() {
@@ -22,6 +22,9 @@ export function SiteFooter() {
           <p className="eyebrow text-white/50">Speak with our team</p>
           <a href={`tel:${brand.phone.replace(/\s/g, "")}`} className="mt-5 flex items-center gap-3 text-sm text-white/75">
             <Phone className="text-[#b99763]" size={17} /> {brand.phone}
+          </a>
+          <a href={`mailto:${brand.email}`} className="mt-4 flex items-center gap-3 text-sm text-white/75">
+            <Mail className="text-[#b99763]" size={17} /> {brand.email}
           </a>
           <a href={`https://wa.me/${brand.whatsapp}`} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 text-sm text-[#d3b786]">
             Chat on WhatsApp <ArrowUpRight size={15} />
